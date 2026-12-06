@@ -61,7 +61,7 @@ dev = [
     "ruff==0.17.3",
     "pre-commit==4.6.2",
     "pillow==13.0.0",
-    "filelock==4.2.1",  # Security floor for transitive development dependencies
+    "filelock==4.3.0",  # Security floor for transitive development dependencies
     "datamodel_code_generator==0.87.0",
     "build==1.6.1",
     "pip-audit==2.10.1",
